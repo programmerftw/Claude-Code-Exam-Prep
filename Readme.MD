@@ -1,6 +1,6 @@
-# Claude Certification Prep — CCDV-F & CCAR-F
+# Claude Certification Prep — CCDV-F, CCAR-F, CCDV-P & CCAR-P
 
-Study pack for Anthropic’s **Claude Certified Developer – Foundations** and **Claude Certified Architect – Foundations**.
+Study pack for Anthropic’s **Claude Certified Developer** and **Claude Certified Architect** exams, at Foundations and Professional.
 
 Wrong answers on these exams are usually real features used in the wrong place. Prep for that: know *what a mechanism is for*, not just that it exists.
 
@@ -9,9 +9,9 @@ Wrong answers on these exams are usually real features used in the wrong place. 
 ## What’s inside
 
 ```text
-books/              Deep study guides (327–347 pages)
-summarised notes/   Condensed revision (~15 pages each)
-sample questions/   Full-length practice sets (53 + 60 items)
+books/              Deep study guides
+summarised notes/   Condensed revision
+sample questions/   Full-length practice sets
 ```
 
 | Path | CCDV-F | CCAR-F |
@@ -19,6 +19,12 @@ sample questions/   Full-length practice sets (53 + 60 items)
 | Book | `books/Claude-Certified-Developer-Foundations.pdf` | `books/Claude-Certified-Architect-Foundations.pdf` |
 | Notes | `summarised notes/Claude-Developer-Revision-Notes.pdf` | `summarised notes/Claude-Architect-Revision-Notes.pdf` |
 | Practice | `sample questions/CCDV-F questions.pdf` | `sample questions/CCAR-F sample questions.pdf` |
+
+| Path | CCDV-P | CCAR-P |
+|---|---|---|
+| Book | `books/Claude-Certified-Developer-Professional.pdf` | `books/Claude-Certified-Architect-Professional.pdf` |
+| Notes | `summarised notes/Claude-Developer-Professional-Revision-Notes.pdf` | `summarised notes/Claude-Architect-Professional-Revision-Notes.pdf` |
+| Practice | `sample questions/CCDV-P questions.pdf` | `sample questions/CCAR-P sample questions.pdf` |
 
 Independent study aids — not affiliated with Anthropic. Verify exam details against the official guide.
 
@@ -28,7 +34,17 @@ Independent study aids — not affiliated with Anthropic. Verify exam details ag
 
 **Primary place for concepts + mock exams:** [skillupcertified.com](https://www.skillupcertified.com/)
 
-Use it to learn domain concepts under timed pressure, then come back here for deep notes and full offline practice papers.
+Foundations tracks:
+
+- [CCDV-F](https://www.skillupcertified.com/anthropic/ccdv-f)
+- [CCAR-F](https://www.skillupcertified.com/anthropic/ccar-f)
+
+Professional tracks:
+
+- [CCDV-P](https://www.skillupcertified.com/anthropic/ccdv-p)
+- [CCAR-P](https://www.skillupcertified.com/anthropic/ccar-p)
+
+Use it to learn domain concepts under timed pressure, then come back here for deep notes and full offline practice papers. For CCAR-P, trust the official exam guide for current domain weights.
 
 ---
 
@@ -49,7 +65,7 @@ Use it to learn domain concepts under timed pressure, then come back here for de
 3. Timed PDF practice set from `sample questions/` (120 minutes)
 4. One more SkillUp mock → sit the exam
 
-**Taking both?** CCDV-F first (API/integration muscle), then CCAR-F (architecture trade-offs).
+**Taking a track?** Sit Foundations first, then Professional. CCDV-F before CCDV-P (API/integration muscle, then production operations). CCAR-F before CCAR-P (architecture trade-offs, then enterprise design and governance).
 
 ---
 
